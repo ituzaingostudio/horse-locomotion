@@ -1,7 +1,7 @@
 # Decisions
 
 Dated entries, newest last. Each says what was asked, what was chosen and why. Entries
-made mid-build by Claude are marked "decided by Claude, pending review".
+made mid-build by Claude are marked "decided by Claude".
 
 ## 2026-12-17: Project direction (chosen by the owner)
 
@@ -61,7 +61,7 @@ research passes (`docs/refs/reports/`).
   GitHub Pages).
 - **Web demo later:** the viewer in WebAssembly on Cloudflare, after the MVP.
 
-## 2026-12-17: Copyright holder in LICENSE (decided by Claude, pending review)
+## 2026-12-17: Copyright holder in LICENSE (decided by Claude)
 
 - **Question:** whose name goes in the MIT licence?
 - **Choice:** "Ituzaingó Studio", the owning organization.
